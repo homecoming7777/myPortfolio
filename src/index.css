@@ -75,6 +75,12 @@
   mask-image: radial-gradient(ellipse at 30% 30%, #000 0%, transparent 70%);
 }
 
+/* softer dot grid used behind project cards without a screenshot */
+.hero-grid-soft {
+  background-image: radial-gradient(rgb(255 255 255 / 0.08) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
 /* tech marquee */
 @keyframes marquee {
   to {

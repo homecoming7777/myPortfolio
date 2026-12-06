@@ -1,13 +1,30 @@
-# React + Vite
+# Abdessamad Benzekri — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio of Abdessamad Benzekri, a full-stack developer in Casablanca working with React and Laravel.
 
-Currently, two official plugins are available:
+**Live site:** https://ab-portfolio-eta.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+![Portfolio preview](public/og.jpg)
 
-## Expanding the ESLint configuration
+## Built with
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# myPortfolio
+- React 19 + Vite
+- Tailwind CSS 4
+- AOS scroll animations
+- EmailJS for the contact form
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+## Structure
+
+- `src/pages/Home.jsx`: the single page (hero, about, skills, services, projects, process, contact)
+- `src/components/`: section components (project cards, contact form, marquee, cursor and so on)
+- `projects.jsx` / `skills.jsx`: the content shown on the page; edit these to add projects or skills
+- `public/`: images, the hero video and the CV
+
+Deployed on Vercel from the `main` branch.

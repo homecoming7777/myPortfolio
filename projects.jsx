@@ -1,193 +1,89 @@
+// Tech icons, defined once and reused by every project below
+const tech = {
+   html: { name: "HTML", img: "https://www.svgrepo.com/show/452228/html-5.svg" },
+   tailwind: { name: "Tailwind CSS", img: "https://www.svgrepo.com/show/354431/tailwindcss-icon.svg" },
+   js: { name: "JavaScript", img: "https://www.svgrepo.com/show/353925/javascript.svg" },
+   ts: { name: "TypeScript", img: "typescript.svg" },
+   php: { name: "PHP", img: "https://www.svgrepo.com/show/373966/php.svg" },
+   mysql: { name: "MySQL", img: "https://www.svgrepo.com/show/303251/mysql-logo.svg" },
+   react: { name: "React", img: "https://www.svgrepo.com/show/355190/reactjs.svg" },
+   router: { name: "React Router", img: "https://www.svgrepo.com/show/354262/react-router.svg" },
+   laravel: { name: "Laravel", img: "https://www.svgrepo.com/show/353985/laravel.svg" },
+};
+
 export const projects = [
    {
-      id:1,
-      title: "Crypto",
-      description: "A modern cryptocurrency dashboard that provides real-time market data, price tracking, and interactive charts for major digital assets.",
-      Project_image: "crypto.PNG",
-      stack: [
-         {
-            name:"html",
-            img: "https://www.svgrepo.com/show/452228/html-5.svg"
-         },
-         {
-            name:"tailwindcss",
-            img: "https://www.svgrepo.com/show/354431/tailwindcss-icon.svg"
-         },
-         {
-            name:"javascript",
-            img:"https://www.svgrepo.com/show/353925/javascript.svg"
-         }
-      ]
+      id: 1,
+      title: "HomeServe",
+      description:
+         "A home-services marketplace with three roles: clients find and book services, providers manage their listings and bookings, and admins oversee the platform. Includes reviews, notifications, a services map, a revenue chart, and an interface in English, French and Arabic.",
+      // no screenshot yet: the card shows the three role dashboards instead
+      roles: ["Client", "Provider", "Admin"],
+      stack: [tech.react, tech.ts, tech.tailwind, tech.laravel, tech.mysql],
+      repo: "https://github.com/homecoming7777/HomeServe-app",
    },
    {
-      id:2,
-      title: "Online coaching",
-      description: "Gym project for online coaching and health consultations, ",
-      Project_image: "gym.PNG",
-      stack: [
-         {
-            name:"html",
-            img: "https://www.svgrepo.com/show/452228/html-5.svg"
-         },
-         {
-            name:"tailwindcss",
-            img: "https://www.svgrepo.com/show/354431/tailwindcss-icon.svg"
-         },
-         {
-            name:"javascript",
-            img:"https://www.svgrepo.com/show/353925/javascript.svg"
-         }
-      ]
+      id: 2,
+      title: "Digital Medical Office",
+      description:
+         "Replaces paper records in a medical office with one clean app for creating and managing everything about patients.",
+      Project_image: "capture.webp",
+      stack: [tech.react, tech.tailwind, tech.router],
+      link: "https://cabinetdigitaliser.vercel.app/",
+      repo: "https://github.com/homecoming7777/cabinetDigitaliser",
    },
    {
-      id:3,
-      title: "Avocado products",
-      description: "A modern product website dedicated to natural avocado-based items. It features a clean, fresh design showcasing healthy products, their benefits",
-      Project_image: "avoca.PNG",
-      stack: [
-         {
-            name:"html",
-            img: "https://www.svgrepo.com/show/452228/html-5.svg"
-         },
-         {
-            name:"tailwindcss",
-            img: "https://www.svgrepo.com/show/354431/tailwindcss-icon.svg"
-         },
-         {
-            name:"javascript",
-            img:"https://www.svgrepo.com/show/353925/javascript.svg"
-         }
-      ]
+      id: 3,
+      title: "Football Predictions",
+      description:
+         "A football analytics site with weekly Premier League match predictions, team stats, form analysis and results tracking.",
+      Project_image: "predictions.webp",
+      stack: [tech.html, tech.tailwind, tech.js, tech.php, tech.mysql],
+      link: "https://predictions.infinityfreeapp.com",
+      repo: "https://github.com/homecoming7777/MyPredictionWebsite",
    },
    {
-      id:4,
-      title: "Restaurant",
-      description: "A stylish and responsive restaurant website that highlights the menu, chef specialties, reservation options, and customer reviews.",
-      Project_image: "restaurant.PNG",
-      stack: [
-         {
-            name:"html",
-            img: "https://www.svgrepo.com/show/452228/html-5.svg"
-         },
-         {
-            name:"tailwindcss",
-            img: "https://www.svgrepo.com/show/354431/tailwindcss-icon.svg"
-         },
-         {
-            name:"javascript",
-            img:"https://www.svgrepo.com/show/353925/javascript.svg"
-         }
-      ]
+      id: 4,
+      title: "Movie App",
+      description:
+         "Browse movies, like them and keep a list of your favourites.",
+      Project_image: "movieapp.webp",
+      stack: [tech.react, tech.tailwind, tech.router],
+      repo: "https://github.com/homecoming7777/MovieApp",
    },
    {
-      id:5,
-      title: "Predictions",
-      description: "A football analytics website that provides weekly Premier League match predictions, team stats, form analysis, and results tracking.",
-      Project_image: "predictions.PNG",
-      stack: [
-         {
-            name:"html",
-            img: "https://www.svgrepo.com/show/452228/html-5.svg"
-         },
-         {
-            name:"tailwindcss",
-            img: "https://www.svgrepo.com/show/354431/tailwindcss-icon.svg"
-         },
-         {
-            name:"javascript",
-            img:"https://www.svgrepo.com/show/353925/javascript.svg"
-         },
-         {
-            name:"php",
-            img:"https://www.svgrepo.com/show/373966/php.svg"
-         },
-         {
-            name:"mysql",
-            img:"https://www.svgrepo.com/show/303251/mysql-logo.svg"
-         }
-      ],
-      link:"https://predictions.infinityfreeapp.com" 
+      id: 5,
+      title: "Crypto Dashboard",
+      description:
+         "A cryptocurrency dashboard with market data, price tracking and interactive charts for the major digital assets.",
+      Project_image: "crypto.webp",
+      stack: [tech.html, tech.tailwind, tech.js],
    },
    {
-      id:6,
-      title: "online  Coaching",
-      description: "new paradigm of online coaching",
-      Project_image: "GYM1.PNG",
-      stack: [
-         {
-            name:"html",
-            img: "https://www.svgrepo.com/show/452228/html-5.svg"
-         },
-         {
-            name:"tailwindcss",
-            img: "https://www.svgrepo.com/show/354431/tailwindcss-icon.svg"
-         },
-         {
-            name:"javascript",
-            img:"https://www.svgrepo.com/show/353925/javascript.svg"
-         }
-      ]
+      id: 6,
+      title: "Restaurant Website",
+      description:
+         "A responsive restaurant website that highlights the menu, chef specialties, reservations and customer reviews.",
+      Project_image: "restaurant.webp",
+      stack: [tech.html, tech.tailwind, tech.js],
+      repo: "https://github.com/homecoming7777/frontEndRestaurant",
    },
    {
-      id:7,
-      title: "mini movie app",
-      description: "mini movie app appear movies and can like them and add it into favorite movies",
-      Project_image: "movieApp.PNG",
-      stack: [
-         {
-            name:"React",
-            img: "https://www.svgrepo.com/show/355190/reactjs.svg"
-         },
-         {
-            name:"tailwindcss",
-            img: "https://www.svgrepo.com/show/354431/tailwindcss-icon.svg"
-         },
-         {
-            name:"React Router",
-            img:"https://www.svgrepo.com/show/354262/react-router.svg"
-         }
-      ]
+      id: 7,
+      title: "Online Coaching",
+      description:
+         "A gym website for online coaching and health consultations.",
+      Project_image: "gym1.webp",
+      stack: [tech.html, tech.tailwind, tech.js],
    },
    {
-      id:8,
-      title: "Todo-List App",
-      description: "Todo-list app task manager",
-      Project_image: "todo.PNG",
-      stack: [
-         {
-            name:"React",
-            img: "https://www.svgrepo.com/show/355190/reactjs.svg"
-         },
-         {
-            name:"tailwindcss",
-            img: "https://www.svgrepo.com/show/354431/tailwindcss-icon.svg"
-         },
-         {
-            name:"React Router",
-            img:"https://www.svgrepo.com/show/354262/react-router.svg"
-         }
-      ],
-      link:"https://mytodolist-iota.vercel.app/"
+      id: 8,
+      title: "Todo List",
+      description:
+         "A simple task manager built with React.",
+      Project_image: "todo.webp",
+      stack: [tech.react, tech.tailwind, tech.router],
+      link: "https://mytodolist-iota.vercel.app/",
+      repo: "https://github.com/homecoming7777/MytodoList",
    },
-   {
-      id:9,
-      title: "digitalised cabinet",
-      description: "solve a need and replace the pappers with functionnal clean and easy app generate and controle everything about patients",
-      Project_image: "Capture.PNG",
-      stack: [
-         {
-            name:"React",
-            img: "https://www.svgrepo.com/show/355190/reactjs.svg"
-         },
-         {
-            name:"tailwindcss",
-            img: "https://www.svgrepo.com/show/354431/tailwindcss-icon.svg"
-         },
-         {
-            name:"React Router",
-            img:"https://www.svgrepo.com/show/354262/react-router.svg"
-         }
-      ],
-      link:"https://cabinetdigitaliser.vercel.app/"
-   },
-]
+];

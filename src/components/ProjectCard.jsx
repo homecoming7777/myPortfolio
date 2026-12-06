@@ -1,4 +1,6 @@
 import { ArrowUpRight } from "lucide-react";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faGithub } from "@fortawesome/free-brands-svg-icons";
 
 // "https://www.example.com/x" -> "example.com" (shown in the browser bar)
 const hostOf = (url) => {
@@ -37,12 +39,31 @@ export default function ProjectCard({ projects, reverse = false }) {
          </div>
 
          <div className="aspect-video overflow-hidden">
-            <img
-               src={projects.Project_image}
-               className="h-full w-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
-               alt={`${projects.title} preview`}
-               loading="lazy"
-            />
+            {projects.Project_image ? (
+               <img
+                  src={projects.Project_image}
+                  className="h-full w-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
+                  alt={`${projects.title} preview`}
+                  loading="lazy"
+                  decoding="async"
+               />
+            ) : (
+               // no screenshot: show the app's role dashboards as a small diagram
+               <div className="hero-grid-soft flex h-full w-full flex-col items-center justify-center gap-5 p-6">
+                  <p className="bbh-sans-bogle-regular text-2xl text-white sm:text-3xl">{projects.title}</p>
+                  <ul className="flex flex-wrap justify-center gap-3">
+                     {(projects.roles || []).map((role) => (
+                        <li
+                           key={role}
+                           className="rounded-lg border border-[#D7263D]/60 bg-[#D7263D]/10 px-4 py-2 text-sm font-semibold text-white"
+                        >
+                           {role} dashboard
+                        </li>
+                     ))}
+                  </ul>
+                  <p className="text-xs text-gray-400">React + TypeScript front end · Laravel REST API</p>
+               </div>
+            )}
          </div>
       </div>
    );
@@ -81,7 +102,7 @@ export default function ProjectCard({ projects, reverse = false }) {
                      key={index}
                      className="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 bg-white/5"
                   >
-                     <img src={tech.img} className="h-5 w-5 object-contain" alt="" />
+                     <img src={tech.img} className="h-5 w-5 object-contain" alt={tech.name} title={tech.name} loading="lazy" />
                   </li>
                ))}
             </ul>
@@ -90,18 +111,32 @@ export default function ProjectCard({ projects, reverse = false }) {
                {projects.description}
             </p>
 
-            {projects.link ? (
-               <a
-                  href={projects.link}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label={`View project: ${projects.title}`}
-                  className="mt-6 inline-flex cursor-none items-center gap-2 rounded-full bg-[#D7263D] px-5 py-2.5 text-sm font-semibold text-white transition-colors duration-300 hover:bg-white hover:text-black"
-               >
-                  View project
-                  <ArrowUpRight size={16} aria-hidden="true" />
-               </a>
-            ) : null}
+            <div className="mt-6 flex flex-wrap gap-3">
+               {projects.link ? (
+                  <a
+                     href={projects.link}
+                     target="_blank"
+                     rel="noopener noreferrer"
+                     aria-label={`Live demo: ${projects.title}`}
+                     className="inline-flex cursor-none items-center gap-2 rounded-full bg-[#D7263D] px-5 py-2.5 text-sm font-semibold text-white transition-colors duration-300 hover:bg-white hover:text-black"
+                  >
+                     Live demo
+                     <ArrowUpRight size={16} aria-hidden="true" />
+                  </a>
+               ) : null}
+               {projects.repo ? (
+                  <a
+                     href={projects.repo}
+                     target="_blank"
+                     rel="noopener noreferrer"
+                     aria-label={`Source code: ${projects.title}`}
+                     className="inline-flex cursor-none items-center gap-2 rounded-full border border-white/30 px-5 py-2.5 text-sm font-semibold text-white transition-colors duration-300 hover:border-white hover:bg-white hover:text-black"
+                  >
+                     <FontAwesomeIcon icon={faGithub} aria-hidden="true" />
+                     Code
+                  </a>
+               ) : null}
+            </div>
          </div>
       </article>
    );

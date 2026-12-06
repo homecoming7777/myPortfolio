@@ -48,7 +48,7 @@ export default function Home() {
 
             <div className="absolute -z-100 w-full h-180 sm:h-150 overflow-hidden">
                <video
-                  src="pinterest_video_12666442697465639_69da7491.mp4"
+                  src="hero-bg.mp4"
                   className="w-full h-full object-cover opacity-20"
                   loop
                   autoPlay
@@ -64,7 +64,7 @@ export default function Home() {
             <section className="lg:grid lg:grid-cols-2 max-w-7xl mx-auto">
                <div className="pt-28 sm:pt-24 lg:pt-32 px-6 lg:pl-25 lg:pr-6">
                   <img
-                     src="me.jpg"
+                     src="me.webp"
                      alt="Abdessamad"
                      className="mx-auto mb-5 h-24 w-24 rounded-full border-2 border-[#D7263D] object-cover lg:hidden"
                   />
@@ -75,9 +75,9 @@ export default function Home() {
                      Hi, I'm Abdessamad
                   </h2>
 
-                  <h2
+                  <h1
                      aria-label="full-stack software developer"
-                     className="momo-trust-display-regular  text-6xl leading-[0.95] tracking-tight text-center text-white uppercase font-extrabold sm:text-8xl lg:text-left lg:max-w-150 lg:text-8xl"
+                     className="text-6xl leading-[0.95] tracking-tight text-center text-white uppercase font-extrabold sm:text-8xl lg:text-left lg:max-w-150 lg:text-8xl"
                   >
                      {["full-stack", "software", "developer"].map((word, index) => (
                         <span key={word} aria-hidden="true">
@@ -86,7 +86,7 @@ export default function Home() {
                            </span>{" "}
                         </span>
                      ))}
-                  </h2>
+                  </h1>
 
                   <p className="text-gray-300 font-light text-center max-w-md mx-auto mt-5 lg:text-left lg:mx-0">
                      I love turning ideas into clean, functional, and scalable products.
@@ -124,7 +124,7 @@ export default function Home() {
                   <div className="absolute inset-0 translate-x-4 translate-y-4 rounded-2xl border-2 border-[#D7263D]/60"></div>
                   <img
                      className="image relative w-full h-full rounded-2xl"
-                     src="me.jpg"
+                     src="me.webp"
                      alt="Portrait of Abdessamad"
                   />
                </div>
